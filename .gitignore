@@ -1,0 +1,23 @@
+# Local evidence and private working files — never commit
+evidence/
+private/
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.yaml
+secrets.yml
+
+# OS and editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
