@@ -8,6 +8,10 @@ This repository is a **GRC case study**. It shows how a solo founder can design 
 
 Documentation in this repository is licensed under [CC BY 4.0](LICENSE).
 
+## Demo
+
+A short walkthrough of this repository and the control framework is in [`demo/lastsignal-soc2-demo.mp4`](demo/lastsignal-soc2-demo.mp4) (about two minutes, 1280×720, with narration and on-screen captions). The script and storyboard are in [`demo/demo-script.md`](demo/demo-script.md).
+
 ## Scope
 
 | Item | Decision |
